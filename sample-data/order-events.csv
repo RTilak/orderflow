@@ -1,0 +1,103 @@
+order_id,timestamp,event_type,actor,note
+ORD-001,2024-06-01T08:00:00Z,VALIDATE_OK,system,Auto-validated by rule engine
+ORD-001,2024-06-01T08:05:00Z,START_PROCESS,proc-1,Processing initiated
+ORD-001,2024-06-01T08:15:00Z,COMPLETE,proc-1,Order fulfilled successfully
+ORD-002,2024-06-01T08:10:00Z,VALIDATE_OK,system,Validated after manual review
+ORD-002,2024-06-01T09:10:00Z,START_PROCESS,proc-2,Processing started
+ORD-002,2024-06-01T10:10:00Z,COMPLETE,proc-2,Completed after 2hr wait
+ORD-003,2024-06-01T08:20:00Z,VALIDATE_OK,system,Validated
+ORD-003,2024-06-01T08:30:00Z,START_PROCESS,proc-1,Processing started
+ORD-003,2024-06-01T09:00:00Z,FAIL,proc-1,External payment service timeout
+ORD-004,2024-06-01T08:30:00Z,CANCEL,customer-5,Customer cancelled before validation
+ORD-005,2024-06-01T08:40:00Z,VALIDATE_OK,system,Validated
+ORD-005,2024-06-01T08:55:00Z,CANCEL,customer-8,Order no longer needed
+ORD-006,2024-06-01T08:50:00Z,VALIDATE_OK,system,Validated
+ORD-006,2024-06-01T10:50:00Z,START_PROCESS,proc-3,Started after queue backlog
+ORD-006,2024-06-01T13:50:00Z,COMPLETE,proc-3,Completed after 5hr
+ORD-007,2024-06-01T09:00:00Z,VALIDATE_OK,system,Awaiting processor assignment
+ORD-008,2024-06-01T09:10:00Z,VALIDATE_OK,system,Validated
+ORD-008,2024-06-01T09:30:00Z,START_PROCESS,proc-2,Processing in progress
+ORD-009,2024-06-01T09:20:00Z,VALIDATE_FAIL,system,Missing required fields in payload
+ORD-010,2024-06-01T09:30:00Z,VALIDATE_OK,system,Validated
+ORD-010,2024-06-01T09:45:00Z,START_PROCESS,proc-1,Processing
+ORD-010,2024-06-01T10:05:00Z,COMPLETE,proc-1,Done
+ORD-010,2024-06-01T10:10:00Z,COMPLETE,proc-1,Duplicate complete — anomaly
+ORD-011,2024-06-01T10:00:00Z,VALIDATE_OK,system,Validated
+ORD-011,2024-06-01T10:01:00Z,VALIDATE_OK,system,Retry attempt 1 — illegal
+ORD-011,2024-06-01T10:02:00Z,VALIDATE_OK,system,Retry attempt 2 — illegal
+ORD-011,2024-06-01T10:03:00Z,VALIDATE_OK,system,Retry attempt 3 — illegal
+ORD-011,2024-06-01T10:04:00Z,VALIDATE_OK,system,Retry attempt 4 — illegal
+ORD-011,2024-06-01T10:05:00Z,VALIDATE_OK,system,Retry attempt 5 — illegal
+ORD-011,2024-06-01T10:06:00Z,START_PROCESS,proc-2,Processing started
+ORD-011,2024-06-01T10:07:00Z,VALIDATE_OK,proc-2,Stale event 1 — illegal
+ORD-011,2024-06-01T10:08:00Z,VALIDATE_OK,proc-2,Stale event 2 — illegal
+ORD-011,2024-06-01T10:09:00Z,VALIDATE_OK,proc-2,Stale event 3 — illegal
+ORD-011,2024-06-01T10:10:00Z,VALIDATE_OK,proc-2,Stale event 4 — illegal
+ORD-011,2024-06-01T10:11:00Z,VALIDATE_OK,proc-2,Stale event 5 — illegal
+ORD-011,2024-06-01T10:12:00Z,VALIDATE_OK,proc-2,Stale event 6 — illegal
+ORD-011,2024-06-01T10:13:00Z,COMPLETE,proc-2,Completed
+ORD-011,2024-06-01T10:14:00Z,COMPLETE,stale-agent,Post-terminal stale 1
+ORD-011,2024-06-01T10:15:00Z,COMPLETE,stale-agent,Post-terminal stale 2
+ORD-011,2024-06-01T10:16:00Z,COMPLETE,stale-agent,Post-terminal stale 3
+ORD-011,2024-06-01T10:17:00Z,COMPLETE,stale-agent,Post-terminal stale 4
+ORD-011,2024-06-01T10:18:00Z,COMPLETE,stale-agent,Post-terminal stale 5
+ORD-011,2024-06-01T10:19:00Z,COMPLETE,stale-agent,Post-terminal stale 6
+ORD-011,2024-06-01T10:20:00Z,COMPLETE,stale-agent,Post-terminal stale 7
+ORD-011,2024-06-01T10:21:00Z,COMPLETE,stale-agent,Post-terminal stale 8
+ORD-012,2024-06-01T11:00:00Z,VALIDATE_OK,system,Validated
+ORD-012,2024-06-01T11:10:00Z,START_PROCESS,proc-3,Processing
+ORD-012,2024-06-01T11:25:00Z,COMPLETE,proc-3,Completed
+ORD-012,2024-06-01T11:27:00Z,FAIL,proc-3,Late error — post terminal INVALID
+ORD-012,2024-06-01T11:28:00Z,CANCEL,customer-3,Late cancel — post terminal INVALID
+ORD-012,2024-06-01T11:29:00Z,COMPLETE,proc-3,Duplicate complete — INVALID
+ORD-013,2024-06-01T12:00:00Z,VALIDATE_OK,system,Validated
+ORD-013,2024-06-01T15:00:00Z,START_PROCESS,proc-1,Long queue wait
+ORD-013,2024-06-01T20:00:00Z,COMPLETE,proc-1,Completed after 8hr
+ORD-014,2024-06-01T13:00:00Z,VALIDATE_OK,system,Validated
+ORD-014,2024-06-01T13:20:00Z,START_PROCESS,proc-2,Processing started
+ORD-014,2024-06-01T14:20:00Z,CANCEL,manager-1,Emergency stop from operations team
+ORD-015,2024-06-01T14:00:00Z,VALIDATE_OK,system,Validated
+ORD-015,2024-06-01T14:30:00Z,START_PROCESS,proc-3,Processing
+ORD-015,2024-06-01T15:15:00Z,FAIL,proc-3,Dependency service unavailable
+ORD-015,2024-06-01T15:17:00Z,COMPLETE,retry-bot,Post-terminal INVALID
+ORD-015,2024-06-01T15:19:00Z,FAIL,retry-bot,Duplicate fail INVALID
+ORD-016,2024-06-01T15:00:00Z,VALIDATE_OK,system,Validated
+ORD-016,2024-06-01T15:15:00Z,START_PROCESS,proc-1,Processing in progress
+ORD-017,2024-06-01T16:00:00Z,VALIDATE_OK,system,Validated — high-value order
+ORD-017,2024-06-01T20:00:00Z,START_PROCESS,proc-2,Long queue — priority adjusted
+ORD-017,2024-06-02T16:00:00Z,COMPLETE,proc-2,Completed after 24hr processing
+ORD-018,2024-06-01T17:00:00Z,VALIDATE_OK,system,Validated
+ORD-018,2024-06-01T21:00:00Z,START_PROCESS,proc-3,Processing after queue
+ORD-018,2024-06-02T05:00:00Z,COMPLETE,proc-3,Completed after 12hr
+ORD-019,2024-06-01T18:00:00Z,VALIDATE_OK,system,Validated
+ORD-019,2024-06-01T19:30:00Z,CANCEL,customer-12,Customer changed their mind
+ORD-020,2024-06-01T19:00:00Z,VALIDATE_OK,system,Validated
+ORD-020,2024-06-01T19:05:00Z,COMPLETE,system,Illegal — not in PROCESSING
+ORD-020,2024-06-01T19:10:00Z,FAIL,system,Illegal — not in PROCESSING
+ORD-020,2024-06-01T19:15:00Z,START_PROCESS,proc-1,Processing started correctly
+ORD-020,2024-06-01T20:15:00Z,COMPLETE,proc-1,Completed
+ORD-021,2024-06-01T20:00:00Z,VALIDATE_OK,system,Validated
+ORD-021,2024-06-01T20:20:00Z,START_PROCESS,proc-1,Processing
+ORD-021,2024-06-01T21:00:00Z,COMPLETE,proc-1,Completed
+ORD-022,2024-06-01T21:00:00Z,VALIDATE_OK,system,Validated
+ORD-022,2024-06-01T21:30:00Z,START_PROCESS,proc-2,Processing
+ORD-022,2024-06-01T22:30:00Z,FAIL,proc-2,Error in downstream service
+ORD-023,2024-06-01T22:00:00Z,CANCEL,customer-20,Customer cancelled at intake
+ORD-024,2024-06-01T23:00:00Z,VALIDATE_OK,system,Validated
+ORD-024,2024-06-02T01:00:00Z,START_PROCESS,proc-3,Processing after queue
+ORD-024,2024-06-02T05:00:00Z,COMPLETE,proc-3,Completed after 6hr
+ORD-025,2024-06-02T00:00:00Z,VALIDATE_OK,system,Validated — awaiting queue slot
+ORD-026,2024-06-02T00:30:00Z,VALIDATE_OK,system,Validated
+ORD-026,2024-06-02T01:00:00Z,START_PROCESS,proc-1,Processing
+ORD-026,2024-06-02T02:30:00Z,COMPLETE,proc-1,Completed after 2hr
+ORD-027,2024-06-02T01:00:00Z,VALIDATE_OK,system,Validated
+ORD-027,2024-06-02T01:15:00Z,START_PROCESS,proc-2,Processing
+ORD-027,2024-06-02T01:30:00Z,COMPLETE,proc-2,Completed
+ORD-028,2024-06-02T02:00:00Z,VALIDATE_OK,system,Validated
+ORD-028,2024-06-02T02:20:00Z,START_PROCESS,proc-3,Processing
+ORD-028,2024-06-02T03:20:00Z,FAIL,proc-3,Timeout during external call
+ORD-029,2024-06-02T03:00:00Z,VALIDATE_OK,system,Validated
+ORD-029,2024-06-02T04:00:00Z,CANCEL,customer-30,Business rule violation detected
+ORD-030,2024-06-02T04:00:00Z,VALIDATE_OK,system,Validated — bulk order
+ORD-030,2024-06-02T10:00:00Z,START_PROCESS,proc-1,Processing after long queue
+ORD-030,2024-06-02T22:00:00Z,COMPLETE,proc-1,Completed after 18hr processing

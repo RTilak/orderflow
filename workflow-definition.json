@@ -1,0 +1,20 @@
+{
+  "states": [
+    "RECEIVED",
+    "VALIDATED",
+    "PROCESSING",
+    "COMPLETED",
+    "FAILED",
+    "CANCELLED"
+  ],
+  "transitions": [
+    { "from": "RECEIVED",   "on": "VALIDATE_OK",   "to": "VALIDATED"  },
+    { "from": "RECEIVED",   "on": "VALIDATE_FAIL",  "to": "FAILED"     },
+    { "from": "RECEIVED",   "on": "CANCEL",          "to": "CANCELLED"  },
+    { "from": "VALIDATED",  "on": "START_PROCESS",   "to": "PROCESSING" },
+    { "from": "VALIDATED",  "on": "CANCEL",          "to": "CANCELLED"  },
+    { "from": "PROCESSING", "on": "COMPLETE",         "to": "COMPLETED"  },
+    { "from": "PROCESSING", "on": "FAIL",             "to": "FAILED"     },
+    { "from": "PROCESSING", "on": "CANCEL",          "to": "CANCELLED"  }
+  ]
+}
